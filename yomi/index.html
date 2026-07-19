@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洋美自動車鈑金工業所｜さいたま市桜区の鈑金塗装・車検</title>
+<meta name="description" content="さいたま市桜区の鈑金塗装・車検。創業38年の職人が、交換ではなく修理で直します。Googleクチコミ★4.8。お見積り無料。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ────────────────────────────────────────────
+   洋美自動車鈑金工業所 「下地の色」
+   鉄黒の上に、錆止めの赤、マスキングテープの生成り。
+   塗装の下にある仕事を、そのまま見せる。
+──────────────────────────────────────────── */
+:root{
+  --iron:#1A1714;        /* 鉄黒(温かみのある黒) */
+  --iron-2:#241F1A;      /* 鉄黒・明 */
+  --oxide:#A6402D;       /* 錆止めプライマー */
+  --oxide-deep:#83301F;
+  --tape:#E8DCC3;        /* マスキングテープ */
+  --tape-deep:#DCCDA9;
+  --paper:#F1EADB;       /* 生成りの紙 */
+  --steel:#8F877B;       /* 鋼灰 */
+  --milk:#EFE9DE;        /* 暗地の上の文字色 */
+  --disp:"Shippori Antique B1",sans-serif;
+  --go:"Zen Kaku Gothic New",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--go);color:var(--milk);background:var(--iron);line-height:2;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--oxide);color:#fff}
+
+/* 鉄の質感(全暗色セクション共通) */
+.steel-bg{position:relative;background:var(--iron)}
+.steel-bg::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    repeating-linear-gradient(94deg,rgba(255,255,255,.016) 0 1px,transparent 1px 7px),
+    radial-gradient(120% 90% at 50% 0%,rgba(255,255,255,.05),transparent 60%);}
+.steel-bg>*{position:relative}
+
+/* マスキングテープ(このサイトの署名。眉ラベルは全部これ) */
+.tape{display:inline-block;background:linear-gradient(180deg,var(--tape),var(--tape-deep));
+  color:var(--iron);font-weight:700;font-size:.8rem;letter-spacing:.22em;
+  padding:7px 26px 7px 22px;transform:rotate(-1.6deg);
+  clip-path:polygon(2% 0,98% 4%,100% 20%,99% 100%,3% 96%,0 78%,1% 12%);
+  box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.tape.r{transform:rotate(1.2deg)}
+
+/* ───── ヘッダー ───── */
+.top{position:sticky;top:0;z-index:50;background:rgba(26,23,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid #33291F}
+.top-in{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top-name{font-family:var(--disp);font-size:1.02rem;letter-spacing:.08em}
+.top-tel{display:flex;align-items:center;gap:9px;text-decoration:none}
+.top-tel .mark{width:34px;height:34px;border-radius:50%;background:var(--oxide);display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.top-tel .num{font-family:var(--disp);font-size:1.12rem;letter-spacing:.03em;line-height:1.3;display:block}
+.top-tel .sub{font-size:.66rem;color:var(--steel);display:block;line-height:1.3}
+@media(max-width:640px){.top-name{font-size:.9rem}.top-tel .num{font-size:1rem}}
+
+/* ───── ヒーロー ───── */
+.hero-in{max-width:1120px;margin:0 auto;padding:88px 20px 84px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:stretch}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(2rem,5.4vw,3.7rem);line-height:1.6;letter-spacing:.04em;margin-top:34px;color:#FFF9EE}
+.hero h1 .paint{position:relative;z-index:0;white-space:nowrap;padding:0 .12em;color:#fff}
+.hero h1 .paint::before{content:"";position:absolute;inset:.08em -.06em .02em;z-index:-1;
+  background:linear-gradient(97deg,transparent 0%,var(--oxide) 3%,var(--oxide-deep) 50%,var(--oxide) 97%,transparent 100%);
+  transform:skew(-6deg) rotate(-.6deg)}
+.hero-attr{margin-top:24px;font-size:.82rem;color:var(--steel);letter-spacing:.1em}
+.hero-lede{margin-top:30px;max-width:33em;font-size:.95rem;color:#C7BEB0}
+.hero-cta{margin-top:42px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;letter-spacing:.05em;padding:14px 30px;border-radius:2px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn-tel{background:var(--oxide);color:#fff;box-shadow:0 4px 18px rgba(166,64,45,.4)}
+.btn-tel .b1{font-family:var(--disp);font-size:1.25rem}
+.btn small{font-size:.68rem;opacity:.85;letter-spacing:.08em}
+.btn-ghost{border:1px solid #4A4034;color:var(--milk);justify-content:center}
+.btn-ghost .b1{font-weight:700;font-size:.95rem}
+
+/* ヒーロー右:縦書き+打刻プレート */
+.hero-side{display:flex;gap:26px;align-items:stretch}
+.tate{writing-mode:vertical-rl;font-family:var(--disp);font-size:1.35rem;letter-spacing:.5em;color:var(--tape);border-left:1px solid #3A3128;padding-left:22px}
+.plate{align-self:flex-end;background:linear-gradient(160deg,#2B251E,#201B16);border:1px solid #3A3128;border-radius:3px;padding:18px 20px 14px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.plate .num{font-family:var(--disp);font-size:2.1rem;color:#B9AE9C;letter-spacing:.05em;line-height:1.2;
+  text-shadow:0 1px 0 rgba(255,255,255,.07),0 -1px 2px rgba(0,0,0,.8)}
+.plate .cap{font-size:.66rem;color:var(--steel);letter-spacing:.3em;margin-top:4px}
+@media(max-width:820px){
+  .hero-in{grid-template-columns:1fr;padding:56px 20px 60px}
+  .hero-side{flex-direction:row-reverse;justify-content:flex-end;gap:20px}
+  .tate{font-size:1.05rem;padding-left:16px}
+  .hero h1{margin-top:26px}
+}
+
+/* ───── 打刻ストリップ ───── */
+.strip{border-top:1px solid #33291F;border-bottom:1px solid #33291F;background:var(--iron-2)}
+.strip-in{max-width:1120px;margin:0 auto;padding:26px 20px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:10px}
+.strip .cell{text-align:center;padding:4px 16px}
+.strip .v{font-family:var(--disp);font-size:1.45rem;letter-spacing:.04em;color:#CFC5B4;white-space:nowrap;
+  text-shadow:0 1px 0 rgba(255,255,255,.06),0 -1px 2px rgba(0,0,0,.7)}
+.strip .v .star{color:var(--oxide)}
+.strip .k{font-size:.68rem;color:var(--steel);letter-spacing:.22em;margin-top:2px}
+@media(max-width:640px){.strip .v{font-size:1.05rem}.strip .k{font-size:.6rem;letter-spacing:.12em}}
+
+/* ───── セクション共通 ───── */
+section{padding:84px 20px}
+.sec-in{max-width:1120px;margin:0 auto}
+.sec-head{margin-bottom:48px}
+.sec-title{font-family:var(--disp);font-weight:400;font-size:clamp(1.55rem,3.4vw,2.3rem);letter-spacing:.05em;line-height:1.6;margin-top:20px}
+.sec-note{margin-top:14px;font-size:.92rem;max-width:38em}
+
+/* ───── 仕事内容(明・生成り紙/現品札) ───── */
+.works{background:var(--paper);color:#2A241C}
+.works .sec-note{color:#6B6254}
+.works .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px}
+.fuda{background:#FBF7EC;border:1px solid #D9CDB4;border-radius:3px;padding:34px 26px 28px;position:relative;
+  box-shadow:0 3px 14px rgba(42,36,28,.08)}
+.fuda::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);
+  width:14px;height:14px;border-radius:50%;background:var(--paper);border:1px solid #C9BB9E;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.15)}    /* 現品札の紐穴 */
+.fuda h3{font-family:var(--disp);font-size:1.2rem;letter-spacing:.1em;color:var(--oxide-deep);text-align:center;margin-top:10px}
+.fuda .en{display:block;text-align:center;font-size:.62rem;letter-spacing:.34em;color:#A2937A;margin-top:4px}
+.fuda p{font-size:.9rem;margin-top:18px;color:#4A4234;line-height:2}
+
+/* ───── お客様の声(暗・テープ留めパネル) ───── */
+.voices .sec-note{color:var(--steel)}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+.voice{background:var(--iron-2);border:1px solid #3A3128;padding:34px 28px 26px;position:relative}
+.voice::before,.voice::after{content:"";position:absolute;top:-9px;width:64px;height:20px;
+  background:linear-gradient(180deg,rgba(232,220,195,.9),rgba(220,205,169,.9));
+  clip-path:polygon(3% 0,97% 6%,100% 88%,0 100%);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.voice::before{left:18px;transform:rotate(-4deg)}
+.voice::after{right:18px;transform:rotate(3deg)}
+.voice .stars{color:var(--oxide);letter-spacing:.2em;font-size:.85rem}
+.voice p{margin-top:16px;font-size:.92rem;color:#D8CFC0;line-height:2.05}
+.voice .src{margin-top:16px;font-size:.7rem;color:var(--steel);letter-spacing:.1em}
+
+/* ───── 車検(明・作業伝票) ───── */
+.shaken{background:var(--paper);color:#2A241C}
+.shaken .sec-note{color:#6B6254}
+.shaken-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:52px;align-items:start}
+@media(max-width:880px){.shaken-grid{grid-template-columns:1fr}}
+.steps{list-style:none}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-bottom:1px dashed #C9BB9E}
+.steps li:last-child{border-bottom:none}
+.steps .n{font-family:var(--disp);font-size:1.5rem;color:#B3A488;
+  text-shadow:0 1px 0 #fff}
+.steps h3{font-size:1rem;font-weight:700;letter-spacing:.06em;color:#2A241C}
+.steps p{font-size:.88rem;color:#5C5344;margin-top:4px}
+.denpyo{background:#FBF7EC;border:1px solid #D9CDB4;padding:38px 32px 30px;position:relative;box-shadow:0 8px 30px rgba(42,36,28,.12)}
+.denpyo::before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%) rotate(-1.4deg);
+  width:120px;height:24px;background:linear-gradient(180deg,var(--tape),var(--tape-deep));
+  clip-path:polygon(2% 0,98% 8%,100% 86%,0 100%);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.denpyo h3{font-family:var(--disp);letter-spacing:.32em;font-size:1.05rem;text-align:center;color:#2A241C;border-bottom:2px solid #2A241C;padding-bottom:12px}
+.denpyo table{width:100%;border-collapse:collapse;margin-top:18px;font-size:.9rem}
+.denpyo th,.denpyo td{padding:11px 6px;border-bottom:1px solid #E4DAC4;text-align:left;font-weight:500;color:#4A4234}
+.denpyo td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;color:#2A241C}
+.denpyo .sub th,.denpyo .sub td{font-weight:400;color:#8A7E68;font-size:.82rem}
+.denpyo tfoot th{font-weight:700;color:#2A241C}
+.denpyo tfoot td{color:var(--oxide-deep);font-size:1.25rem;font-family:var(--disp)}
+.denpyo .fine{margin-top:16px;font-size:.72rem;color:#8A7E68;line-height:1.8}
+
+/* ───── 店主より(暗・手紙) ───── */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+@media(max-width:880px){.about-grid{grid-template-columns:1fr}}
+.about-story p{margin-bottom:1.3em;font-size:.96rem;color:#D8CFC0}
+.about-story .sign{font-family:var(--disp);font-size:1.05rem;letter-spacing:.16em;margin-top:30px;color:var(--tape)}
+.gaiyo{border-top:2px solid var(--oxide)}
+.gaiyo dl{display:grid;grid-template-columns:7.5em 1fr;font-size:.9rem}
+.gaiyo dt{padding:14px 4px;border-bottom:1px solid #33291F;color:var(--steel);letter-spacing:.12em}
+.gaiyo dd{padding:14px 4px;border-bottom:1px solid #33291F;color:#D8CFC0}
+.gaiyo a{color:var(--tape);font-weight:700;text-decoration:none}
+
+/* ───── フッターCTA(錆止めの赤で締める) ───── */
+.cta{background:linear-gradient(165deg,var(--oxide),var(--oxide-deep));color:#fff;text-align:center}
+.cta .cap{font-size:.8rem;letter-spacing:.3em;opacity:.85}
+.cta .sec-title{margin-top:14px;color:#fff}
+.cta .tel-big{font-family:var(--disp);font-size:clamp(2rem,6.5vw,3.4rem);letter-spacing:.05em;color:#fff;text-decoration:none;display:inline-block;margin-top:20px}
+.cta .hours{font-size:.85rem;opacity:.85;margin-top:10px}
+footer{background:#120F0C;color:#6E655A;font-size:.75rem;text-align:center;padding:26px 20px 100px;letter-spacing:.08em}
+@media(min-width:761px){footer{padding-bottom:26px}}
+
+/* ───── モバイル固定バー ───── */
+.mobar{position:fixed;bottom:0;left:0;right:0;z-index:60;display:none;grid-template-columns:1fr 1fr;gap:1px;background:#120F0C}
+.mobar a{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 8px 14px;text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:.08em}
+.mobar a small{font-size:.62rem;font-weight:500;opacity:.8}
+.mobar .m-tel{background:var(--oxide);color:#fff}
+.mobar .m-info{background:#241F1A;color:var(--milk)}
+@media(max-width:760px){.mobar{display:grid}}
+
+/* reveal(JS無効でも全文表示) */
+@media(prefers-reduced-motion:no-preference){
+  html.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  html.js .rv.on{opacity:1;transform:none}
+}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--tape);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="top-name">洋美自動車鈑金工業所</div>
+    <a class="top-tel" href="tel:0488624028">
+      <span class="mark">☎</span>
+      <span><span class="num">048-862-4028</span><span class="sub">8:30〜18:00 日曜定休</span></span>
+    </a>
+  </div>
+</header>
+
+<main>
+<section class="hero steel-bg" style="padding:0">
+  <div class="hero-in">
+    <div>
+      <span class="tape">さいたま市桜区｜鈑金塗装・車検</span>
+      <h1>「職人としての腕は、<br><span class="paint">間違いない</span>。」</h1>
+      <p class="hero-attr">── お客様がGoogleに寄せてくださったクチコミより</p>
+      <p class="hero-lede">他店で「交換しないと直らない」と言われたキズやへこみも、まずご相談ください。創業38年、部品を替えるのではなく直す技術で、費用をおさえてきれいに仕上げます。</p>
+      <div class="hero-cta">
+        <a class="btn btn-tel" href="tel:0488624028"><span class="b1">☎ 048-862-4028</span><small>タップで発信・見積り無料</small></a>
+        <a class="btn btn-ghost" href="#access"><span class="b1">店舗案内を見る</span></a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <p class="tate">直せるものは、直す。</p>
+      <div class="plate"><span class="num">38</span><div class="cap">創業・年</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-in">
+    <div class="cell"><div class="v"><span class="star">★</span> 4.8</div><div class="k">Googleクチコミ評価</div></div>
+    <div class="cell"><div class="v">創業38年</div><div class="k">この土地で積んだ経験</div></div>
+    <div class="cell"><div class="v">交換より、修理</div><div class="k">費用をおさえる直し方</div></div>
+  </div>
+</div>
+
+<section class="works">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <span class="tape">仕事内容</span>
+      <h2 class="sec-title">鈑金も、車検も、同じ手で。</h2>
+      <p class="sec-note">分解して、叩いて、塗って、直す。部品交換に頼らない直し方が、うちの仕事です。</p>
+    </div>
+    <div class="grid">
+      <div class="fuda rv">
+        <h3>鈑金・塗装</h3><span class="en">BODY &amp; PAINT</span>
+        <p>キズ・へこみ・事故修理。経年劣化した色に合わせる調色まで、跡を残さず仕上げます。「交換するしかない」と言われた箇所も、まずはご相談を。</p>
+      </div>
+      <div class="fuda rv">
+        <h3>車検・整備</h3><span class="en">SHAKEN</span>
+        <p>鈑金職人の目で下回りまで確認する車検です。不要な交換はすすめません。費用のご了承をいただいてから作業します。</p>
+      </div>
+      <div class="fuda rv">
+        <h3>保険修理・代車</h3><span class="en">INSURANCE</span>
+        <p>事故の保険対応もおまかせください。保険会社とのやりとりを含めてサポートし、修理中は代車をご用意します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voices steel-bg">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <span class="tape r">お客様の声</span>
+      <h2 class="sec-title">評判は、つくるものではなく<br>いただくもの。</h2>
+      <p class="sec-note">Googleに寄せられた実際のクチコミより、原文のまま掲載しています。</p>
+    </div>
+    <div class="voice-grid">
+      <div class="voice rv">
+        <span class="stars">★★★★★</span>
+        <p>ぶつけてパーツがズレてしまい、他店では「交換しないと直らない」と言われて費用を覚悟していましたが、こちらにご相談したところ、2人の職人さんがその場で分解し、すぐに直してくださいました。費用も非常にリーズナブル。</p>
+        <p class="src">Googleのクチコミより(1ヶ月前)</p>
+      </div>
+      <div class="voice rv">
+        <span class="stars">★★★★★</span>
+        <p>会社を始めて38年という、どれほど信頼を積み上げてきたかが一つ一つわかる、とっても良心的な板金屋さんでした。工場の見てくれは今一歩かもしれませんが、職人としての腕は間違いないです。</p>
+        <p class="src">Googleのクチコミより(9ヶ月前)</p>
+      </div>
+      <div class="voice rv">
+        <span class="stars">★★★★★</span>
+        <p>おじさんが面白く丁寧に直してくれる板金屋さん。長い付き合いになりそう😊</p>
+        <p class="src">Googleのクチコミより(4年前)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shaken">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <span class="tape">車検</span>
+      <h2 class="sec-title">車検は、通すためでなく<br>次の2年を守るために。</h2>
+      <p class="sec-note">必要な整備と不要な整備を、作業前にきちんと分けてご説明します。不要な交換をおすすめすることはありません。</p>
+    </div>
+    <div class="shaken-grid">
+      <ol class="steps rv">
+        <li><span class="n">一</span><div><h3>お電話でご予約</h3><p>車種と車検満了日をお知らせください。概算をその場でお伝えします。</p></div></li>
+        <li><span class="n">二</span><div><h3>お預かり・点検</h3><p>国家資格整備士が点検し、整備が必要な箇所を写真でご説明します。</p></div></li>
+        <li><span class="n">三</span><div><h3>ご了承いただいてから整備</h3><p>金額のご了承をいただくまで、追加作業は一切行いません。</p></div></li>
+        <li><span class="n">四</span><div><h3>お引き渡し</h3><p>整備内容をご説明してお引き渡し。次回満了日もこちらで管理します。</p></div></li>
+      </ol>
+      <div class="denpyo rv">
+        <h3>御見積書(概算)</h3>
+        <table>
+          <tbody>
+            <tr><th>車検基本料(小型乗用車)</th><td>25,300円〜</td></tr>
+            <tr class="sub"><th>├ 法定24ヶ月点検</th><td>込</td></tr>
+            <tr class="sub"><th>└ 検査代行・事務手数料</th><td>込</td></tr>
+            <tr><th>法定費用(重量税・自賠責・印紙)</th><td>43,330円〜</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th>合計(税込)</th><td>68,630円〜</td></tr>
+          </tfoot>
+        </table>
+        <p class="fine">※本ページはデモのため料金は見本です。実際の料金はヒアリングのうえ正確に掲載します。法定費用は車種・重量により異なります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about steel-bg" id="access">
+  <div class="sec-in">
+    <div class="sec-head rv">
+      <span class="tape r">店主より</span>
+      <h2 class="sec-title">工場の見た目は今一歩。<br>腕で、38年やってきました。</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-story rv">
+        <p>北海道・奥尻島から上京し、この桜区桜田で鈑金の仕事を始めて38年になります。</p>
+        <p>うちのやり方は昔から変わりません。部品をぽんと交換すれば早いところを、直せるものは分解して、叩いて、塗って、直す。そのほうがお客様の財布にやさしいし、何より職人の仕事だからです。</p>
+        <p>工場の見てくれは、正直、今一歩です。それでも通ってくださる方がいるのは、仕上がりだけは裏切らないからだと思っています。キズ一つ、へこみ一つでも、どうぞ気軽に持ってきてください。</p>
+        <p class="sign">洋美自動車鈑金工業所　店主</p>
+      </div>
+      <div class="gaiyo rv">
+        <dl>
+          <dt>屋号</dt><dd>有限会社 洋美自動車鈑金工業所</dd>
+          <dt>所在地</dt><dd>〒338-0833 埼玉県さいたま市桜区桜田1丁目17-14</dd>
+          <dt>電話</dt><dd><a href="tel:0488624028">048-862-4028</a></dd>
+          <dt>営業時間</dt><dd>8:30〜18:00(要確認)</dd>
+          <dt>定休日</dt><dd>日曜・祝日(要確認)</dd>
+          <dt>対応内容</dt><dd>鈑金塗装・車検・一般整備・保険修理</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="sec-in rv">
+    <p class="cap">見積り無料・電話見積りOK</p>
+    <h2 class="sec-title">まずは、お電話ください。</h2>
+    <a class="tel-big" href="tel:0488624028">048-862-4028</a>
+    <p class="hours">8:30〜18:00 日曜定休</p>
+  </div>
+</section>
+</main>
+
+<footer>© 有限会社 洋美自動車鈑金工業所 ｜ このページは提案用デモです(非公開)</footer>
+
+<nav class="mobar" aria-label="お問い合わせ">
+  <a class="m-tel" href="tel:0488624028">電話をかける<small>タップで発信</small></a>
+  <a class="m-info" href="#access">店舗案内<small>住所・営業時間</small></a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -5% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
